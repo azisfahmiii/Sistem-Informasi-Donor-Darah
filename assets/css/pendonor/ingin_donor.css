@@ -1,0 +1,16 @@
+/* Cari jadwal donor (ingin_donor.php) */
+.card form[method=get] .muted{flex-basis:100%}
+.card form[method=get] input[type=search]{flex:1 1 100%}
+@media (max-width:720px){
+  /* tiap jadwal jadi kartu; tanggal & jam ditonjolkan, tombol Daftar selebar kartu */
+  table.tabel-hp tr{padding:12px 14px}
+  table.tabel-hp td[data-label="Tanggal"]{font-size:17px;font-weight:800;color:var(--merah-tua)}
+  table.tabel-hp td[data-label="Tanggal"]::before,table.tabel-hp td[data-label="Jam"]::before,table.tabel-hp td[data-label="Lokasi"]::before{display:none}
+  table.tabel-hp td[data-label="Tanggal"],table.tabel-hp td[data-label="Jam"],table.tabel-hp td[data-label="Lokasi"]{padding-left:0}
+  table.tabel-hp td[data-label="Jam"]{padding-top:0;font-weight:600}
+  table.tabel-hp td[data-label="Lokasi"]{display:block;border-top:1px dashed var(--garis);margin-top:6px;padding-top:10px}
+  table.tabel-hp td[data-label="Lokasi"] .badge{margin-top:6px}
+  table.tabel-hp td:not([data-label]){display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:1px dashed var(--garis);margin-top:6px;padding-top:12px}
+  table.tabel-hp td:not([data-label]) form,table.tabel-hp td:not([data-label])>button{flex:1}
+  table.tabel-hp td:not([data-label]) button{width:100%;min-height:46px;font-size:15px}
+}

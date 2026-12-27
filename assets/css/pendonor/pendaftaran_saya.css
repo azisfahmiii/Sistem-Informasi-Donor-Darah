@@ -1,0 +1,11 @@
+/* Pendaftaran saya (pendaftaran.php) */
+td[data-label="No. antrean"] b,td:nth-child(4) b{font-size:16px;color:var(--merah-tua)}
+@media (max-width:720px){
+  table.tabel-hp td[data-label="Tanggal"]{font-size:17px;font-weight:800}
+  table.tabel-hp td[data-label="Tanggal"]::before,table.tabel-hp td[data-label="Jam"]::before{display:none}
+  table.tabel-hp td[data-label="Tanggal"],table.tabel-hp td[data-label="Jam"]{padding-left:0}
+  table.tabel-hp td[data-label="Jam"]{padding-top:0;font-weight:600}
+  table.tabel-hp td[data-label="Status"]{flex-wrap:wrap}
+  table.tabel-hp td:not([data-label]) form{flex:1}
+  table.tabel-hp td:not([data-label]) button{width:100%}
+}
