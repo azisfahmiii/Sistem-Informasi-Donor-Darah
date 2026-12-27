@@ -1,0 +1,44 @@
+/* ==========================================================
+   VARIABEL TAMPILAN — ubah di sini, berubah di semua halaman
+   ========================================================== */
+@font-face{font-family:'Plus Jakarta Sans';font-weight:400;font-style:normal;font-display:swap;src:url('../../font/plus-jakarta-sans-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:500 600;font-style:normal;font-display:swap;src:url('../../font/plus-jakarta-sans-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-style:normal;font-display:swap;src:url('../../font/plus-jakarta-sans-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:800 900;font-style:normal;font-display:swap;src:url('../../font/plus-jakarta-sans-latin-800-normal.woff2') format('woff2')}
+
+:root{
+  /* warna utama */
+  --merah:#B3121B;        /* warna merek: tombol, aktif, angka penting */
+  --merah-tua:#7A0C12;    /* hover, teks di atas merah muda */
+  --merah-muda:#FBEAEA;   /* latar lembut bertema merah */
+  --tinta:#1E1A1D;        /* teks utama & sidebar */
+  --abu:#5F5A62;          /* teks kedua (kontras >= 4.5:1 di atas putih) */
+  --abu-pudar:#8C8690;    /* angka nol, keterangan sangat sekunder */
+  --garis:#E6E3E7;        /* garis & border */
+  --latar:#F5F4F6;        /* latar halaman */
+  --putih:#FFFFFF;
+
+  /* warna status */
+  --hijau:#17734A;  --hijau-muda:#E6F4EC;
+  --kuning:#7A4B00; --kuning-muda:#FFF1D6;
+  --biru:#2459A0;   --biru-muda:#E7F0FA;
+  --oranye:#9A4A00; --oranye-muda:#FFE9D6;
+
+  /* huruf */
+  --huruf:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --ukuran:15px;
+  --ukuran-kecil:13px;
+
+  /* bentuk & jarak */
+  --sudut-besar:20px;
+  --sudut:16px;
+  --sudut-kecil:12px;
+  --jarak:16px;
+  --bayang:0 1px 2px rgba(30,26,29,.04),0 4px 16px rgba(30,26,29,.05);
+
+  /* tata letak */
+  --lebar-sidebar:256px;
+  --lebar-konten:1120px;
+  --tinggi-bawah:68px;
+}
+@media (max-width:720px){:root{--ukuran:14.5px;--jarak:14px}}

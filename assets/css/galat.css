@@ -1,0 +1,7 @@
+/* Halaman galat: akses ditolak, tidak ditemukan, form kedaluwarsa */
+body.galat{min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--latar)}
+.kotak-galat{max-width:440px;width:100%;background:var(--putih);border:1px solid var(--garis);border-radius:var(--sudut-besar);padding:32px 28px;text-align:center;box-shadow:var(--bayang)}
+.logo-galat{display:block;width:44px;height:44px;margin:0 auto 14px;background:var(--merah);-webkit-mask:var(--ikon-tetes) center/contain no-repeat;mask:var(--ikon-tetes) center/contain no-repeat}
+.kotak-galat h1{font-size:22px;font-weight:800;margin:0 0 6px}
+.kotak-galat p{color:var(--abu);margin:6px 0}
+.kotak-galat .aksi{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
