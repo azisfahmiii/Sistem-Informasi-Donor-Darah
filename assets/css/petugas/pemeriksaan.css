@@ -1,0 +1,10 @@
+/* Petugas pemeriksaan: antrean & form pemeriksaan (pemeriksaan.php) */
+@media (min-width:1000px){
+  .card form[method=post]:not(.inline){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px;align-items:start}
+  .card form[method=post]:not(.inline)>*:not(.lbl):not(label){grid-column:1/-1}
+  .card form[method=post]:not(.inline) input,.card form[method=post]:not(.inline) select{max-width:none}
+  .card form[method=post]:not(.inline)>button{justify-self:start;margin-top:14px}
+}
+@media (max-width:720px){
+  table.tabel-hp td[data-label]:first-child{font-size:17px;font-weight:800}
+}

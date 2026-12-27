@@ -1,0 +1,9 @@
+/* Petugas registrasi: pendaftar hari ini (hari_ini.php) */
+details>summary.lbl{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border:1px dashed #D9D5DC;border-radius:var(--sudut-kecil);color:var(--merah)}
+details[open]>summary.lbl{margin-bottom:8px}
+td form.inline input{max-width:150px;display:inline-block;margin:0 4px 0 0;vertical-align:middle}
+@media (max-width:720px){
+  table.tabel-hp td:not([data-label]) form.inline{display:flex;gap:8px;width:100%}
+  table.tabel-hp td:not([data-label]) form.inline input{flex:1;max-width:none}
+  table.tabel-hp td[data-label]:first-child{font-size:17px;font-weight:800}
+}
