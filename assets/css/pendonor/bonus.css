@@ -1,0 +1,14 @@
+/* Kartu Tanda Donor (kartu_donor.php): kartu, sertifikat, info syarat */
+.kartu{max-width:380px;margin-top:10px;border-radius:var(--sudut-besar);padding:20px 22px;color:#fff;background:linear-gradient(140deg,var(--merah) 0%,#D7262F 100%);box-shadow:0 12px 28px rgba(122,12,18,.28);position:relative;overflow:hidden}
+.kartu::after{content:'';position:absolute;right:-40px;top:-30px;width:170px;height:210px;background:rgba(255,255,255,.09);-webkit-mask:var(--ikon-tetes) center/contain no-repeat;mask:var(--ikon-tetes) center/contain no-repeat}
+.kartu .kt{font-size:12px;letter-spacing:.12em;opacity:.9;font-weight:700}
+.kartu .nm{font-size:21px;font-weight:800;margin:10px 0}
+.kartu .baris-kartu{display:flex;justify-content:space-between;align-items:flex-end}
+.kartu .kanan{text-align:right}
+.kartu .gd{font-size:42px;font-weight:800;line-height:1}
+.kartu table{color:#fff;font-size:13px;margin-top:10px;width:auto}
+.kartu td{border:0;padding:2px 10px 2px 0;background:none!important}
+.kartu small{color:#fff;opacity:.8}
+.card ul{margin:8px 0 14px;color:var(--tinta)}
+.card ul li{margin:4px 0}
+@media print{.card:not(.cetak),.warn{display:none}.kartu{box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}}

@@ -1,0 +1,10 @@
+/* Sertifikat donor (sertifikat.php) — siap cetak */
+body.sertifikat{background:var(--latar);padding:20px 12px}
+.s{max-width:760px;margin:auto;background:#fff;border:8px double var(--merah);padding:40px 28px;text-align:center;font-family:Georgia,'Times New Roman',serif}
+.s .logo-s{width:48px;height:58px;margin:0 auto 8px;background:var(--merah);-webkit-mask:var(--ikon-tetes) center/contain no-repeat;mask:var(--ikon-tetes) center/contain no-repeat}
+.s h1{color:var(--merah);margin:0 0 4px;letter-spacing:.08em;font-size:28px}
+.s .n{font-size:30px;margin:14px 0;border-bottom:1px solid #999;display:inline-block;padding:0 18px}
+.s p{margin:8px 0;font-size:17px}
+.s .k{font-size:13px;color:var(--abu);margin-top:26px;font-family:var(--huruf)}
+.aksi-cetak{display:flex;justify-content:center;margin:16px 0}
+@media print{body.sertifikat{background:#fff;padding:0}.aksi-cetak{display:none}.s{-webkit-print-color-adjust:exact;print-color-adjust:exact}}

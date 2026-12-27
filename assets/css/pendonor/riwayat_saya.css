@@ -1,0 +1,7 @@
+/* Riwayat donor saya (riwayat_saya.php) */
+.card small{display:block;margin-top:10px}
+@media (max-width:720px){
+  table.tabel-hp td[data-label="Kapan"]{font-size:17px;font-weight:800}
+  table.tabel-hp td[data-label="Kapan"]::before{display:none}
+  table.tabel-hp td[data-label="Kapan"]{padding-left:0}
+}
