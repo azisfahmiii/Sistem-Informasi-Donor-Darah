@@ -1,0 +1,11 @@
+/* Halaman daftar akun (register.php). Tampilan dasar ikut publik/login.css. */
+.langkah{color:var(--abu);font-size:13px;font-weight:600;margin:2px 0 10px}
+.langkah-daftar{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.langkah-daftar li{display:flex;flex-direction:column;padding:14px 16px 14px 56px;position:relative;border-radius:var(--sudut);background:rgba(255,255,255,.1);counter-increment:d}
+.langkah-daftar{counter-reset:d}
+.langkah-daftar li::before{content:counter(d);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-weight:800}
+.langkah-daftar li.aktif{background:#fff;color:var(--tinta)}
+.langkah-daftar li.aktif::before{background:var(--merah);color:#fff}
+.langkah-daftar span{font-size:13.5px;opacity:.85}
+.catatan{margin:14px 0 0;padding:12px 14px;background:var(--latar);border-radius:var(--sudut-kecil);color:var(--abu);font-size:13px;text-align:center}
+@media (max-width:860px){.langkah-daftar{display:none}}
