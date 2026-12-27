@@ -1,0 +1,14 @@
+/* Data master: pendonor, wilayah, akun (pendonor.php, wilayah.php, users.php) */
+.card form[method=post]:not(.inline){max-width:760px}
+@media (min-width:1000px){
+  .card>form[method=post]:not(.inline){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;align-items:start}
+  .card>form[method=post]:not(.inline)>button,.card>form[method=post]:not(.inline)>p,.card>form[method=post]:not(.inline)>.btn{grid-column:1/-1;justify-self:start;margin-top:14px}
+  .card>form[method=post]:not(.inline) input,.card>form[method=post]:not(.inline) select,.card>form[method=post]:not(.inline) textarea{max-width:none}
+  /* label dan isiannya satu blok (.isian), jadi selalu berpindah kolom bersama */
+  .card>form[method=post]:not(.inline)>.lebar{grid-column:1/-1}
+}
+@media (max-width:720px){
+  table.tabel-hp td:first-child{font-weight:700}
+  table.tabel-hp td:first-child::before{display:none}
+  table.tabel-hp td:first-child{padding-left:0}
+}

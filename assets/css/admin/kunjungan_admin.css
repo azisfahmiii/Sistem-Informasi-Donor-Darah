@@ -1,0 +1,7 @@
+/* Kunjungan: koreksi riwayat & laporan (riwayat.php, laporan.php) */
+table tr:last-child>th{color:var(--tinta);border-top:1px solid var(--garis)}
+@media (max-width:720px){
+  table.tabel-hp td:first-child{font-weight:700}
+  table.tabel-hp td:first-child::before{display:none}
+  table.tabel-hp td:first-child{padding-left:0}
+}

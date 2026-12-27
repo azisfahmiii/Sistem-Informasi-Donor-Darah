@@ -1,0 +1,5 @@
+# Folder unggahan (poster kegiatan). Hanya berisi gambar bernama acak; skrip apa pun tidak boleh dijalankan di sini.
+Options -Indexes -ExecCGI
+<FilesMatch "(?i)\.(php\d*|phtml|phar|pht|phps|shtml|cgi|pl|py|sh|htaccess)$">
+  Require all denied
+</FilesMatch>

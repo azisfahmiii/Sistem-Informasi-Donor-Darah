@@ -1,0 +1,6 @@
+/* Dashboard (dashboard.php) — admin & petugas */
+.grid:has(.stat){grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.grid:has(.stat) .card a{display:inline-block;margin-top:6px;font-size:13px}
+.grid:not(:has(.stat))>.card table td:last-child{text-align:right;font-weight:700;color:var(--tinta)}
+.card.wrap>.muted{font-size:12.5px}
+.card.wrap table tr:last-child th{color:var(--tinta);border-top:1px solid var(--garis);border-bottom:0}

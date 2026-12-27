@@ -1,0 +1,11 @@
+/* Kegiatan, form kegiatan, jadwal, lokasi (kegiatan.php, kegiatan_form.php, jadwal.php, lokasi.php) */
+a.card .stat{font-size:26px}
+a.card{color:var(--abu)!important;font-size:13.5px;font-weight:600}
+.card img{border-radius:var(--sudut-kecil)}
+.card h3{font-size:22px}
+details.card>summary,.card details>summary{font-weight:700}
+@media (max-width:720px){
+  table.tabel-hp td:first-child{font-weight:700}
+  table.tabel-hp td:first-child::before{display:none}
+  table.tabel-hp td:first-child{padding-left:0}
+}

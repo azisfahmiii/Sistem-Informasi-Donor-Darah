@@ -1,0 +1,6 @@
+/* Sistem: pengaturan, hak akses, log (sistem.php) */
+.card table td[style*="text-align:center"]{font-weight:700;color:var(--hijau)}
+.card form[method=post] .lbl{max-width:420px}
+@media (max-width:720px){
+  table.tabel-hp td:first-child{font-weight:700}
+}
