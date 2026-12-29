@@ -58,15 +58,6 @@ petugas hanya bisa mengelola kegiatan yang memang ditugaskan kepadanya.
 3. Sesuaikan kredensial database di `config.php` bila perlu (default: host `localhost`, user `root`, password kosong).
 4. Akses lewat `http://localhost/<nama-folder>/`.
 
-## Akun Dummy (Demo)
-
-| Peran | Email | Password |
-|---|---|---|
-| Admin | admin@donor.test | 123456 |
-| Petugas Registrasi | reg@donor.test | 123456 |
-| Petugas Pemeriksaan | periksa@donor.test | 123456 |
-| Pendonor | budi@donor.test | 123456 |
-
 ## Kontributor
 
 - Aditya Najibul Firdaus
